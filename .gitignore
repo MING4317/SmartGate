@@ -1,0 +1,24 @@
+# S32DS build output
+Debug_FLASH/
+Debug_RAM/
+Release/
+
+# Eclipse IDE settings
+.settings/
+.metadata/
+
+# Object files
+*.o
+*.d
+*.elf
+*.map
+*.hex
+*.bin
+*.s19
+*.a
+*.la
+
+# Executables
+*.exe
+*.out
+*.app
